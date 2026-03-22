@@ -1,0 +1,7 @@
+[
+  {
+    "name": "@client-lib",
+    "domain": "API client library, fetch wrappers, client-side types",
+    "owns": ["src/**"]
+  }
+]
